@@ -18,13 +18,13 @@
 <script setup>
 import { ref, watch } from 'vue'
 
-const props = defineProps([
-  'label',
-  'value',
-  'placeholder',
-  'type',
-  'description',
-])
+const props = defineProps({
+  label: { type: String, default: '' },
+  value: { type: String, default: '' },
+  placeholder: { type: String, default: '' },
+  type: { type: String, default: 'text' },
+  description: { type: String, default: '' },
+})
 const emit = defineEmits(['update:modelValue'])
 
 const textareaId = `custom-textarea-${Math.floor(Math.random() * 1000000)}`
