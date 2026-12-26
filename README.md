@@ -1,5 +1,9 @@
 # Wedding App 🎊
 
+> **Estado (2026-12-26): congelado.** La boda se celebró el 2024-10-12 y el dominio
+> `bodasandraypablo.com` no resuelve. No invertir en nuevas funcionalidades; ver
+> `docs/PLAN-ACCION-2026-12-26.md`.
+
 A beautiful, interactive wedding invitation web application built with Vue.js. This app allows couples to create elegant digital wedding invitations with RSVP management, gift registries, and more.
 
 ![Vue.js](https://img.shields.io/badge/Vue.js-3.x-green?style=flat-square)
